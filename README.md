@@ -22,6 +22,30 @@ python3 -m unittest discover -s tests
 - The hook taxonomy is a starting set of regex rules (English plus common Hinglish markers) based on widely used hook formats. It will misclassify some posts. Edit `_RULES_SRC` to suit your niche.
 - Correlation is not causation. A STABLE pattern means "posts with this pattern have reliably beaten their account's baseline in this data", not "this causes reach".
 
+## Demo (synthetic data, 20 accounts)
+
+`examples/demo_posts.csv` holds 1,000 **synthetic** posts from 20 invented accounts (`demo_account_01` to `_20`). They are not real creators and the numbers are not real results. The data was generated with known planted effects so you can see whether the engine finds them:
+
+| Planted effect | What the engine said |
+|---|---|
+| Numbered hooks ("3 mistakes killing your reach"): steady +25% | STABLE, 1.34x median, held on later data (1.27x then 1.49x) |
+| Contrarian hooks: rare 8x spikes, otherwise slightly below normal | SPIKY, median 1.01x |
+| Pain-point hooks: worked early, faded later | Not STABLE; failed the hold-out (1.21x then 0.72x) |
+| Story openers: 20% below normal | AVOID, 0.70x |
+
+Not everything it reports is right. In this run `weekday:Mon` was flagged AVOID even though no weekday effect was planted. The tool tests about 29 patterns at once, so a few false alarms are expected, which is why `validate` exists. Treat verdicts as leads to confirm, not facts.
+
+Reproduce it:
+
+```
+python3 hookscope.py study    examples/demo_posts.csv
+python3 hookscope.py validate examples/demo_posts.csv
+python3 hookscope.py hooks    examples/demo_posts.csv --top 8
+python3 hookscope.py audit    examples/demo_posts.csv --account demo_account_05
+```
+
+Saved outputs are in `examples/` (`study_output.txt`, `validate_output.txt`, `hooks_output.txt`, `audit_output.txt`).
+
 ## Input CSV
 
 Required: `account,timestamp`. Optional: `post_id,url,format,duration_sec,caption,hook_text,views,likes,comments,shares,saves`.
