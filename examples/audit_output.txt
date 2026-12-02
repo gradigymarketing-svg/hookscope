@@ -1,0 +1,23 @@
+Audit: demo_account_05  (50 posts, compared with peer accounts)
+
+Hook mix: none 18%, contrarian 18%, numbered_promise 16%, story_open 16%, pain_point 14%, curiosity_gap 14%, question 4%
+Cadence: 1.5 posts/week, median gap 4.8 days, longest gap 7 days
+Formats: reel 45, carousel 5
+Your use of stable patterns: hook:numbered_promise 16%
+
+Recommendations
+  - none triggered
+
+Your best posts by lift
+  2.6x  3 mistakes killing your reach
+  2.1x  Nobody tells you this about hotel reviews
+  2.0x  3 mistakes killing your reach
+  2.0x  Our rooms, our view
+  1.9x  5 cheezein jo har cafe owner ko jaanni chahiye
+
+Your weakest posts by lift
+  0.2x  Weekend at the lake
+  0.4x  Kal ek guest ne kuch bola
+  0.6x  Tired of empty tables on weekdays
+  0.6x  This is why menus fail
+  0.6x  4 steps to a stronger menu

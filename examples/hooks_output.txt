@@ -1,0 +1,26 @@
+Top hooks by lift (each is one account's own outperformer, so treat as inspiration, not proof):
+   11.6x  [contrarian]  demo_account_13: Hotel photos are overrated
+    8.0x  [contrarian]  demo_account_08: Hotel photos are overrated
+    6.1x  [numbered_promise]  demo_account_17: 5 ways to fill rooms midweek
+    5.9x  [none]  demo_account_14: New menu is live at the cafe
+    5.8x  [numbered_promise]  demo_account_10: 7 tips for better guest reviews
+    5.3x  [pain_point]  demo_account_08: Pareshan ho kya khali tables se
+    4.6x  [numbered_promise]  demo_account_15: 7 tips for better guest reviews
+    4.4x  [numbered_promise]  demo_account_06: 7 tips for better guest reviews
+
+Hook openers used by 2+ accounts (n>=3), ranked by median lift. Confirm with `study` before relying on them:
+   1.60x  n=24  accts=14 hit%=54%  "{n} cheezein jo ..."
+   1.41x  n=22  accts=14 hit%=41%  "{n} ways to ..."
+   1.37x  n=28  accts=16 hit%=46%  "{n} steps to ..."
+   1.35x  n=25  accts=13 hit%=36%  "pareshan ho kya ..."
+   1.23x  n=32  accts=14 hit%=38%  "{n} tips for ..."
+   1.23x  n=26  accts=17 hit%=38%  "hotel photos are ..."
+   1.23x  n=21  accts=14 hit%=38%  "nobody tells you ..."
+   1.22x  n=28  accts=16 hit%=21%  "here's why your ..."
+   1.20x  n=13  accts=11 hit%=31%  "struggling to get ..."
+   1.18x  n=26  accts=14 hit%=31%  "yeh tareeka galat ..."
+   1.16x  n=34  accts=18 hit%=32%  "weekend at the ..."
+   1.14x  n=21  accts=11 hit%=14%  "do you know ..."
+   1.14x  n=15  accts=11 hit%=7%  "this is why ..."
+   1.11x  n=39  accts=18 hit%=31%  "new menu is ..."
+   1.10x  n=20  accts=13 hit%=30%  "{n} mistakes killing ..."

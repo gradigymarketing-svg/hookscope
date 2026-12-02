@@ -1,0 +1,11 @@
+Hold-out test: discovered on the earliest 597 posts, checked on the latest 257 (never seen).
+
+Patterns the engine called STABLE: 1/1 held up
+  HELD   hook:numbered_promise      train 1.27x (n=86)  ->  later 1.49x (n=40)
+
+Naive picks (top hook types by raw average lift): 1/5 held up
+  FAILED hook:contrarian            train 1.05x (n=71)  ->  later 0.82x (n=26)
+  FAILED hook:pain_point            train 1.21x (n=58)  ->  later 0.72x (n=28)
+  HELD   hook:curiosity_gap         train 1.07x (n=84)  ->  later 1.12x (n=33)
+  FAILED hook:none                  train 0.96x (n=148)  ->  later 0.97x (n=66)
+  FAILED hook:question              train 0.99x (n=89)  ->  later 0.77x (n=34)

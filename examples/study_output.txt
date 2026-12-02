@@ -1,0 +1,17 @@
+Posts analysed: 854   Accounts: 20   Metric: views   Baseline: each account+format's own median (leave-one-out)
+Lift 1.00x = that account's typical post. Verdict thresholds are heuristics; see README.
+
+STABLE: beats each account's own baseline across time and accounts  [1]
+  pattern                       n accts  median  90% CI        win%  hit% windows  accts+  top10%
+  hook:numbered_promise       126    20   1.34x  [1.14-1.51]    63%   42%     4/4   15/17     26%
+
+SPIKY: good average, but carried by a few outliers (don't plan around these)  [1]
+  pattern                       n accts  median  90% CI        win%  hit% windows  accts+  top10%
+  hook:contrarian              97    20   1.01x  [0.90-1.12]    51%   25%     2/4    8/17     34%
+
+AVOID: reliably below baseline  [2]
+  pattern                       n accts  median  90% CI        win%  hit% windows  accts+  top10%
+  hook:story_open              91    20   0.70x  [0.64-0.80]    33%   12%     0/4    2/16     27%
+  weekday:Mon                 104    20   0.88x  [0.76-0.99]    43%   20%     1/4    6/20     28%
+
+Neutral: 24   Not enough data: 1   (patterns tested: 29; with many tests some false positives are expected, so run `validate`.)
